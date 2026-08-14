@@ -1,0 +1,14 @@
+{
+  "name": "propr-e2e",
+  "version": "1.0.0",
+  "description": "Disposable fixture for ProPR release qualification",
+  "main": "src/releaseCheck.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
