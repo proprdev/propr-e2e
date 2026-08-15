@@ -17,7 +17,7 @@ const summary = summarizeChecks([
   { name: 'unit-tests', passed: false },
 ]);
 
-// summary => { total: 3, passed: 2, failed: 1, failedNames: ['unit-tests'] }
+// summary => { total: 3, passed: 2, failed: 1, failedNames: ['unit-tests'], allPassed: false }
 ```
 
 Each entry in `checks` must be an object with a non-empty string `name` and a
@@ -27,7 +27,9 @@ boolean `passed`. `summarizeChecks` throws a `TypeError` if:
 - any entry is not a valid `{ name, passed }` object
 - any two entries share the same `name`
 
-The returned `failedNames` array preserves the input order.
+The returned `failedNames` array preserves the input order. The returned
+`allPassed` boolean is `true` exactly when `failed` is zero, including for
+empty input.
 
 ### Running tests
 

@@ -16,6 +16,7 @@ test('all checks passed', () => {
     passed: 2,
     failed: 0,
     failedNames: [],
+    allPassed: true,
   });
 });
 
@@ -32,6 +33,7 @@ test('mixed results preserve input order in failedNames', () => {
     passed: 2,
     failed: 2,
     failedNames: ['build', 'unit-tests'],
+    allPassed: false,
   });
 });
 
@@ -43,6 +45,7 @@ test('empty input returns zeroed summary', () => {
     passed: 0,
     failed: 0,
     failedNames: [],
+    allPassed: true,
   });
 });
 

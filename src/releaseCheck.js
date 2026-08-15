@@ -4,7 +4,7 @@
  * Summarizes an array of release-qualification checks.
  *
  * @param {Array<{name: string, passed: boolean}>} checks
- * @returns {{total: number, passed: number, failed: number, failedNames: string[]}}
+ * @returns {{total: number, passed: number, failed: number, failedNames: string[], allPassed: boolean}}
  */
 function summarizeChecks(checks) {
   if (!Array.isArray(checks)) {
@@ -47,6 +47,7 @@ function summarizeChecks(checks) {
     passed,
     failed: failedNames.length,
     failedNames,
+    allPassed: failedNames.length === 0,
   };
 }
 
